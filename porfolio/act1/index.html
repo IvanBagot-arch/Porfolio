@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+</head>
+<body>
+
+  <header>
+    <h1>My First Website</h1>
+  </header>
+<link rel="stylesheet" href="style.css">
+  <div class="container">
+    <section id="profile">
+      <img src="help.jpg" alt="Profile Picture">
+      <h2>Hello, I'm <span style="color:#007acc;">Your Name</span></h2>
+      <p>Welcome to my first website! I’m learning how to design and build web pages using HTML and CSS. This is my personal space to practice, explore, and grow as a web developer.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I’m passionate about creating simple and clean website designs. My goal is to become a skilled front-end developer and continue improving my skills in coding and design. I enjoy learning new things every day and turning ideas into reality through code.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>If you'd like to connect or share feedback, you can send me a message below!</p>
+      <form onsubmit="event.preventDefault(); alert('Form submitted (demo only).');">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 My First Website — Made with ❤️ using HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
